@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "villagerskins",
+  "version": "1.0.0",
+  "name": "Villager Skins",
+  "description": "Villager mit bestimmten Namensschildern bekommen eigene Skins.",
+  "environment": "client",
+  "mixins": ["villagerskins.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25" }
+}
